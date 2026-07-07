@@ -46,10 +46,15 @@ nutrition: 1
 saturation: 2
 ### Effects
 Swiftness 1 for 254 ticks(12.7 seconds), 81% chance
+
 Regeneration 1 for 104 ticks(5.2 seconds), 60% chance
+
 Night Vision for 163 ticks(8.66 seconds), 31% chance
+
 Leaping 1 for 163 ticks(8.66 seconds), 4% chance
+
 Fire Resistance 1 for 649 ticks(32.45 seconds), 13% chance
+
 Slow Falling 1 for 9 ticks(0.45 seconds), 1% chance
 ## Green Popsicle
 registered as "explomod:gpopsicle"
@@ -59,10 +64,17 @@ nutrition: 1
 saturation: 2
 ### Effects
 Swiftness 2 for 204 ticks(10.2 seconds), 71% chance
+
 Regeneration 1 for 64 ticks(3.2 seconds), 31% chance
+
 Health Boost 1 for 163 ticks(8.66 seconds), 11% chance
+
 Leaping 1 for 393 ticks(19.65 seconds), 84% chance
+
 Bad Luck 1 for 9193 ticks(459.65 seconds), 0.01% chance
+
 Conduit Power 1 for 793 ticks(26.4333 seconds), 0.1% chance
+
 Fire Resistance 1 for 149 ticks(7.45 seconds), 13% chance
+
 Hero of the Village 1 for 897 ticks(44.85 seconds), 0.01% chance
