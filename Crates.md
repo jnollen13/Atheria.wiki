@@ -1,7 +1,7 @@
 # Crates
 Crates can be used to contain sugarcane and eggs and are small enough that hoppers can pick up items that are on top of them.
 ## Empty Crates
-Empty Crates can be bought from the Vendor villager profession for 2 emeralds. Empty Crates can also be bought from the Hermit.
+Empty Crates can be bought from the [Vendor](https://github.com/jnollen13/Atheria/wiki/Vendor) villager profession for 2 emeralds. Empty Crates can also be bought from the Hermit.
 By interacting with them with paper in one hand and sugar cane/eggs in the other hand they can be turned into the corresponding crate.
 ## Filled Crates
 can be crafted with an empty crate, paper, and the item that it is going to be filled with.
