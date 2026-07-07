@@ -1,3 +1,3 @@
 Welcome to the Atheria wiki!
 
-[Popsicles](url)
+[Popsicles](https://github.com/jnollen13/Atheria/wiki/Popsicles)
