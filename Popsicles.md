@@ -56,6 +56,8 @@ Leaping 1 for 163 ticks(8.66 seconds), 4% chance
 Fire Resistance 1 for 649 ticks(32.45 seconds), 13% chance
 
 Slow Falling 1 for 9 ticks(0.45 seconds), 1% chance
+### Recipe
+    
 ## Green Popsicle
 registered as "explomod:gpopsicle"
 
