@@ -59,7 +59,7 @@ Fire Resistance 1 for 649 ticks(32.45 seconds), 13% chance
 
 Slow Falling 1 for 9 ticks(0.45 seconds), 1% chance
 ### Recipe
-    ![blue popsicle recipe](url)
+![blue popsicle recipe](url)
 ## Green Popsicle
 registered as "explomod:gpopsicle"
 
