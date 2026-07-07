@@ -1,5 +1,5 @@
 # Popsicles
-There are four different types of popsicles
+There are four different types of popsicles. a red popsicle, yellow popsicle, green popsicle, and blue popsicle.
 
 ## Red Popsicle
 registered as "explomod:ice_food"
