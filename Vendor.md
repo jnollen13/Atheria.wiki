@@ -2,7 +2,7 @@
 ## How to get
 The vendor can be found in vendor stalls which generate in plains and meadow biomes.
 
-[Vendor Stall](https://media.forgecdn.net/attachments/1746/609/vendor_stall-png.png)
+![Vendor Stall](https://media.forgecdn.net/attachments/1746/609/vendor_stall-png.png)
 
 ## Trades
 ### Level 1
@@ -15,3 +15,6 @@ The vendor can be found in vendor stalls which generate in plains and meadow bio
 1 Emerald for 16-24 Sugar, multiplier: 10%, maxUses: 4
 
 1 Emerald for 14-20 Sugar Cane, multiplier: 10%, maxUses: 4
+## Level 2
+## Level 3
+## Level 4
