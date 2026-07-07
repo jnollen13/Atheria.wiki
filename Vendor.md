@@ -2,6 +2,8 @@
 ## How to get
 The vendor can be found in vendor stalls which generate in plains and meadow biomes.
 
+[Vendor Stall](https://media.forgecdn.net/attachments/1746/609/vendor_stall-png.png)
+
 ## Trades
 ### Level 1
 1 Empty Crate for 2 Emeralds, multiplier: 17%, maxUses: 5
