@@ -17,7 +17,7 @@ Haste 1 for 163 ticks(8.66 seconds), 51% chance
 
 Wind-Charged 10 for 6149 ticks(307.45 seconds), 10% chance
 ### Recipe
-![popsicle recipe](url)
+![popsicle recipe](https://media.forgecdn.net/attachments/1779/7/screenshot_20260707_162830-png.png)
 ## Yellow Popsicle
 registered as "explomod:ypopsicle"
 
@@ -39,7 +39,7 @@ Glowing 1 for 124 ticks(6.2 seconds), 32% chance
 
 Leaping 1 for 224 ticks(11.2 seconds), 40% chance
 ### Recipe
-![yellow popsicle recipe](url)
+![yellow popsicle recipe](https://media.forgecdn.net/attachments/1779/8/screenshot_20260707_162954-png.png)
 ## Blue Popsicle
 registered as "explomod:bpopsicle"
 
@@ -59,7 +59,7 @@ Fire Resistance 1 for 649 ticks(32.45 seconds), 13% chance
 
 Slow Falling 1 for 9 ticks(0.45 seconds), 1% chance
 ### Recipe
-![blue popsicle recipe](url)
+![blue popsicle recipe](https://media.forgecdn.net/attachments/1779/6/screenshot_20260707_162656-png.png)
 ## Green Popsicle
 registered as "explomod:gpopsicle"
 
@@ -83,4 +83,4 @@ Fire Resistance 1 for 149 ticks(7.45 seconds), 13% chance
 
 Hero of the Village 1 for 897 ticks(44.85 seconds), 0.01% chance
 ### Recipe
-![green popsicle recipe](url)
+![green popsicle recipe](https://media.forgecdn.net/attachments/1779/9/screenshot_20260707_163137-png.png)
