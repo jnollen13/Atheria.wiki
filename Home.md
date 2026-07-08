@@ -5,3 +5,9 @@ Welcome to the Atheria wiki!
 [Blocks](https://github.com/jnollen13/Atheria/wiki/Blocks)
 
 [Mobs](https://github.com/jnollen13/Atheria/wiki/Mobs)
+
+[Structures](https://github.com/jnollen13/Atheria/wiki/Structures)
+
+[Biomes](https://github.com/jnollen13/Atheria/wiki/Biomes)
+
+[`explomod:dark`](https://github.com/jnollen13/Atheria/wiki/Dark)
