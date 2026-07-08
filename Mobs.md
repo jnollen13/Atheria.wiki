@@ -2,7 +2,7 @@
 ## Villagers
 [**Vendor**](github.com/jnollen13/Atheria/wiki/Vendor)
 # Others
-* [**Grass Golem**](github.com/jnollen13/Atheria/wiki/Grass_Golem)
-* [**Cave Lizard**](github.com/jnollen13/Atheria/wiki/Cave_Lizard)
+* [**Grass Golem**](github.com/jnollen13/Atheria/wiki/Grass-Golem)
+* [**Cave Lizard**](github.com/jnollen13/Atheria/wiki/Cave-Lizard)
 * [**Hermit**](github.com/jnollen13/Atheria/wiki/Hermit)
-* [**Glow Bat**](github.com/jnollen13/Atheria/wiki/Glow_Bat)
+* [**Glow Bat**](github.com/jnollen13/Atheria/wiki/Glow-Bat)
