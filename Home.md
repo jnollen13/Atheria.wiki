@@ -1,5 +1,7 @@
 Welcome to the Atheria wiki!
 
+**Many things are missing from this wiki.**
+
 [Items](https://github.com/jnollen13/Atheria/wiki/Items)
 
 [Blocks](https://github.com/jnollen13/Atheria/wiki/Blocks)
