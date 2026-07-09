@@ -1,6 +1,6 @@
 # Spawns
 The Grass Golem Spawns in Lush Caves, Plains, and Meadows in groups from 1 to 5 golems with a weight of 1. 
-In the Deep Forest The Grass Golem spawns in groups from 5 to 15 with a weight of 68. 5 Grass Golems also spawn in the Hidden Room and 39 in the Grass Golem Camp. Inside Grass Golem Camps more Grass Golems will spawn in groups of 1 to 5 with a weight of 2.
+In the Deep Forest The Grass Golem spawns in groups from 5 to 15 with a weight of 68. 5 Grass Golems also spawn in the Hidden Room and 39 in the Grass Golem Camp. Inside [Grass Golem Camps](https://github.com/jnollen13/Atheria/wiki/Grass-Golem-Camp) more Grass Golems will spawn in groups of 1 to 5 with a weight of 2.
 # Behavior
 Grass Golems attack Zombies, Villagers, and Players(unless crated by that player).
 If none of these mobs are nearby Grass Golems will hold still and pretend to be grass. Interacting with a Grass Golem with BoneMeal will fully heal it. 
