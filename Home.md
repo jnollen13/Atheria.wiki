@@ -13,3 +13,5 @@ Welcome to the Atheria wiki!
 [Biomes](https://github.com/jnollen13/Atheria/wiki/Biomes)
 
 [`explomod:dark`](https://github.com/jnollen13/Atheria/wiki/Dark)
+
+[Spells](https://github.com/jnollen13/Atheria/wiki/Spells)
