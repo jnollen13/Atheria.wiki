@@ -1,0 +1,4 @@
+## Casting
+## Mana
+## Cooldowns
+## Types
