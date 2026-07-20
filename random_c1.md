@@ -1,3 +1,4 @@
+id: `"explomod:chests/random_c1"`
 ## Roll 1
 1-4 wheat seeds
 
