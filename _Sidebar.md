@@ -1,2 +1,16 @@
 [**Home**](https://github.com/jnollen13/Atheria/wiki/_new?wiki%5Bname%5D=_Footer)
 
+[Items](https://github.com/jnollen13/Atheria/wiki/Items)
+
+[Blocks](https://github.com/jnollen13/Atheria/wiki/Blocks)
+
+[Mobs](https://github.com/jnollen13/Atheria/wiki/Mobs)
+
+[Structures](https://github.com/jnollen13/Atheria/wiki/Structures)
+
+[Biomes](https://github.com/jnollen13/Atheria/wiki/Biomes)
+
+[`explomod:dark`](https://github.com/jnollen13/Atheria/wiki/Dark)
+
+[Spells](https://github.com/jnollen13/Atheria/wiki/Spells)
+
