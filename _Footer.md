@@ -1,1 +1,1 @@
-[Home](https://github.com/jnollen13/Atheria/wiki)
+### [**Home**](https://github.com/jnollen13/Atheria/wiki)
