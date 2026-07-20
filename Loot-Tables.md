@@ -1,0 +1,1 @@
+## [idk](https://github.com/jnollen13/Atheria/wiki/Spells/idk)
