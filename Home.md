@@ -14,4 +14,4 @@ Welcome to the Atheria wiki!
 
 [`explomod:dark`](https://github.com/jnollen13/Atheria/wiki/Dark)
 
-[Spells](https://github.com/jnollen13/Atheria/wiki/Spells)
+[Spells](https://github.com/jnollen13/Atheria/wiki/Spells)ki%5Bname%5D=_Footer
