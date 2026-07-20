@@ -14,3 +14,4 @@ The Dash Sword cannot be crafted but can be found in
  * Dungeon(not minecraft:simple_dungeon) Chests, weight: *5*, 2-4 rolls
  * Jungle Temple Chests, *25%* chance
  * Being used by melee mobs in Trial Chambers, *4.7362%* chance
+ * Parkour Tower Chest, weight *1*, 4-18 rolls, *(note: in that roll there are 15 different entries each with a weight of 1, so there are usually 2 in one of these chests)*
