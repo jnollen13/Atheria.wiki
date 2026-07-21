@@ -2,6 +2,8 @@ structures were added in beta 5
 
 [**Grass Golem Camp**](https://github.com/jnollen13/Atheria/wiki/Grass-Golem-Camp)
 
+[**Grass Golem Camp(Dark varient)**](https://github.com/jnollen13/Atheria/wiki/Dark-Grass-Golem-Camp)
+
 [**Hidden Room**](https://github.com/jnollen13/Atheria/wiki/Hidden-Room)
 
 [**Parkour Tower**](https://github.com/jnollen13/Atheria/wiki/Parkour-Tower)
