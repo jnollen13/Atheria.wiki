@@ -1,0 +1,2 @@
+## Uses
+The Nice Stick is equal to about 3 normal sticks. Because of that this item can be put in the crafting grid to get three sticks. Also if you craft a lader use nice sticks instead of normal sticks then you will craft 27 ladders.
