@@ -14,3 +14,4 @@
 
 [Spells](https://github.com/jnollen13/Atheria/wiki/Spells)
 
+[Loot Tables](https://github.com/jnollen13/Atheria/wiki/Loot-Tables)
