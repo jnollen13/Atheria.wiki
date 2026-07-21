@@ -5,7 +5,7 @@ id: "flight"
 
 linked item: Elytra
 
-Cooldown: 10
+Cooldown: 10 ticks(0.5 seconds)
 
 mana Usage: 1
 
