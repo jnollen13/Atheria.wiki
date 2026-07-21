@@ -5,3 +5,5 @@ structures were added in beta 5
 [**Hidden Room**](https://github.com/jnollen13/Atheria/wiki/Hidden-Room)
 
 [**Parkour Tower**](https://github.com/jnollen13/Atheria/wiki/Parkour-Tower)
+
+[**Ship**](https://github.com/jnollen13/Atheria/wiki/Ship)
