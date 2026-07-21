@@ -11,4 +11,6 @@ There is a mana bar that can be shown by holding G
 [Drain](https://github.com/jnollen13/Atheria/wiki/Drain-Spell)
 
 [High Leap](https://github.com/jnollen13/Atheria/wiki/High-Leap-Spell)
+
+[Null Spell](https://github.com/jnollen13/Atheria/wiki/Null-Spell)
 ## Registry
