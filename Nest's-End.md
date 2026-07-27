@@ -1,0 +1,1 @@
+The nest's end is always next to a spider nests biome.
