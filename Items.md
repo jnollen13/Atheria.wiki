@@ -5,3 +5,5 @@
 [Nice Stick](https://github.com/jnollen13/Atheria/wiki/Nice-Stick)
 
 [Melon Juice](https://github.com/jnollen13/Atheria/wiki/Melon-Juice)
+
+[King's Chalice](https://github.com/jnollen13/Atheria/wiki/King's-Chalice)
