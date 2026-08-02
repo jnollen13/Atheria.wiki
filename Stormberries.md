@@ -6,4 +6,11 @@ Stormberry bushes can be found in Dark Forest, Lush Caves, and the Deep Forest.
 ## Foods
 The stormberry can be crafted into Cake, Cookies, and Pie. And stormberry rolls can be bought from hermits.
 ## Achievements 
-The "Not Related to Storms" achievement can be obtained by getting a normal stormberry. The ""Healthy" - Runt Ironfurnace" achievement can be gotten by Obtaining a stormberry roll. The "Eeb's least favorite food" achievement can be obtained by acquiring a stormberry cake. The "Stormberry Relocator" achievement can be obtained by picking up a stormberry bush.
+
+The "Not Related to Storms" achievement can be obtained by getting a normal stormberry. 
+
+The ""Healthy" - Runt Ironfurnace" achievement can be gotten by obtaining a stormberry roll. 
+
+The "Eeb's least favorite food" achievement can be obtained by acquiring a stormberry cake. 
+
+The "Stormberry Relocator" achievement can be obtained by picking up a stormberry bush.
