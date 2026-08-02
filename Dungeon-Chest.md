@@ -1,3 +1,4 @@
+id: "explomod:chests/dungeon"
 ## Roll 1
  *2-4 rolls*
 ### Diamond
