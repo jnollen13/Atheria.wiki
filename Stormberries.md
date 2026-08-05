@@ -5,6 +5,20 @@ Stormberry bushes can be found in Dark Forest, Lush Caves, and the Deep Forest.
  * Stormberry Cookie, Food Chest, generates 2 when rolled with a weight of 1 in a roll with a total weight of 7, rolled twice. About a 28.571428571428% chance of 2 generating in the chest and about a 2.04081632653% chance of 4 generating in the chest.
 ## Foods
 The stormberry can be crafted into Cake, Cookies, and Pie. And stormberry rolls can be bought from hermits.
+### Stormberry Pie
+Nutrition: 6
+
+Saturation: 0.3
+### Stormberry Cookie
+Nutrition: 2
+
+Saturation: 0.15
+## Stormberry Roll
+Nutrition: 5
+
+Saturation: 1
+
+Restores one heart when consumed.
 ## Achievements 
 
 The "Not Related to Storms" achievement can be obtained by getting a normal stormberry. 
