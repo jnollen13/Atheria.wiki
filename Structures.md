@@ -15,3 +15,5 @@ structures were added in beta 5
 [**Redstone Build**](https://github.com/jnollen13/Atheria/wiki/Redstone-Build)
 
 [**Dungeon**](https://github.com/jnollen13/Atheria/wiki/Dungeon)
+
+[**Monster Outpost**](https://github.com/jnollen13/Atheria/wiki/Monster-Outpost)
